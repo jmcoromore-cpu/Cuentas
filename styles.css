@@ -276,3 +276,36 @@ button { cursor: pointer; }
   font-size: 14px; font-weight: 600; transition: .2s; max-width: 90vw; text-align: center;
 }
 .toast.show { opacity: 1; transform: translateX(-50%); }
+
+/* ---------- Desglose de ingresos ---------- */
+.sub { font-size: 11px; color: var(--muted); }
+.sub b { font-weight: 700; color: var(--soft); }
+.card-dark .sub { color: var(--dark-muted); }
+.card-dark .sub b { color: #fff; }
+.c-lavender { color: var(--lavender); }
+
+/* ---------- Quesitos ---------- */
+.pie-wrap { position: relative; width: 180px; height: 180px; margin: 4px auto 0; }
+.pie-wrap svg { display: block; }
+.pie-wrap path { cursor: pointer; transition: opacity .15s; }
+.pie-c {
+  position: absolute; inset: 0; pointer-events: none;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+}
+.pie-n { font-size: 17px; font-weight: 800; }
+.pie-t { font-size: 11px; color: var(--muted); }
+.legend-list { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.leg-row {
+  width: 100%; min-height: 48px; border: none; border-bottom: 1px solid var(--line); background: transparent;
+  display: flex; align-items: center; gap: 10px; padding: 0 2px; text-align: left;
+}
+.leg-row .dot { flex: none; width: 12px; height: 12px; border-radius: 6px; margin: 0; }
+.leg-n { flex: 1; font-size: 14px; font-weight: 600; }
+.leg-c { font-size: 11px; font-weight: 700; color: var(--muted); background: var(--bg); border-radius: 8px; padding: 1px 6px; margin-left: 4px; }
+.leg-v { font-size: 14px; font-weight: 800; }
+.leg-row .chev { flex: none; color: var(--muted); transition: transform .15s; }
+.leg-row.on .chev { transform: rotate(180deg); }
+.pie-list { background: var(--bg); border-radius: 12px; margin: 6px 0 8px; overflow: hidden; }
+.pie-list .mov { min-height: 52px; padding: 8px 12px; }
+.pie-list .mov-ic { width: 32px; height: 32px; border-radius: 10px; }
+.pie-list .mov-ic svg { width: 16px; height: 16px; }
